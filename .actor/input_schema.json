@@ -6,7 +6,7 @@
     "identifiers": {
       "title": "DOIs, PMIDs, or arXiv IDs (bulk list)",
       "type": "array",
-      "description": "List of identifiers to verify (e.g. 10.1038/s41586-021-03819-2, PMID:9500322, arXiv:1706.03762).",
+      "description": "List of identifiers to verify (e.g. 10.1038/s41586-021-03819-2, PMID:9500320, arXiv:1706.03762).",
       "editor": "stringList",
       "prefill": [
         "10.1038/s41586-021-03819-2",
