@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "CiteGuard Citation Verification Output",
+  "description": "One structured verification record per audited citation (verdict, registry, metadata, issues, BibTeX & RIS).",
+  "properties": {
+    "citations": {
+      "type": "string",
+      "title": "Verified Citations Dataset",
+      "description": "Dataset with one verification item per DOI, PMID, arXiv ID, or extracted reference.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

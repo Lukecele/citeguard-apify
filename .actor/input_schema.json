@@ -1,0 +1,38 @@
+{
+  "title": "CiteGuard Citation & DOI Verifier Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "identifiers": {
+      "title": "DOIs, PMIDs, or arXiv IDs (bulk list)",
+      "type": "array",
+      "description": "List of identifiers to verify (e.g. 10.1038/s41586-021-03819-2, PMID:9500322, arXiv:1706.03762).",
+      "editor": "stringList",
+      "prefill": [
+        "10.1038/s41586-021-03819-2",
+        "10.9999/hallucinated.fake.doi.2026",
+        "PMID:9500322"
+      ]
+    },
+    "text": {
+      "title": "Manuscript / Bibliography Text (optional)",
+      "type": "string",
+      "description": "Paste Markdown, LaTeX, BibTeX, BibLaTeX, RIS, NBIB, ENW, or plain reference lines to extract and verify automatically.",
+      "editor": "textarea"
+    },
+    "urls": {
+      "title": "Public Document or PDF URLs (optional)",
+      "type": "array",
+      "description": "Direct HTTP/HTTPS URLs to .pdf, .tex, .bib, .ris, .nbib, .md, or .txt files (up to 10 files).",
+      "editor": "stringList"
+    },
+    "maxCitations": {
+      "title": "Maximum citations to verify",
+      "type": "integer",
+      "description": "Cap the total number of citations verified in a single run (1–500).",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 500
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "source": { "type": "string", "description": "Origin input label (identifiers, text, or fetched URL)." },
+      "query": { "type": "string", "description": "Original identifier or reference query." },
+      "verified": { "type": "boolean", "description": "True when the citation resolved cleanly with no blocking issues." },
+      "verdict": {
+        "type": "string",
+        "enum": ["VERIFIED", "CHIMERA_MISMATCH", "RETRACTED", "FABRICATED_OR_UNRESOLVED", "REGISTRY_UNAVAILABLE", "ERROR"],
+        "description": "Forensic verification verdict."
+      },
+      "registry": { "type": ["string", "null"], "description": "Authoritative registry that matched the citation." },
+      "title": { "type": ["string", "null"], "description": "Official paper title from registry." },
+      "year": { "type": ["integer", "null"], "description": "Official publication year." },
+      "doi": { "type": ["string", "null"], "description": "Canonical DOI if available." },
+      "url": { "type": ["string", "null"], "description": "Canonical registry URL." },
+      "issues": { "type": "array", "items": { "type": "string" }, "description": "Specific mismatches, 404s, or retraction warnings." },
+      "bibtex": { "type": ["string", "null"], "description": "Normalized verified BibTeX entry." },
+      "ris": { "type": ["string", "null"], "description": "Normalized verified RIS entry for Zotero/EndNote." }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Citation Verification Overview",
+      "description": "Verdict, registry, matched title, DOI, and issues for each audited citation.",
+      "transformation": {
+        "fields": ["verdict", "query", "registry", "title", "year", "doi", "issues"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "verdict": { "label": "Verdict", "format": "text" },
+          "query": { "label": "Input / Ref", "format": "text" },
+          "registry": { "label": "Registry", "format": "text" },
+          "title": { "label": "Official Title", "format": "text" },
+          "year": { "label": "Year", "format": "number" },
+          "doi": { "label": "DOI", "format": "text" },
+          "issues": { "label": "Issues", "format": "array" }
+        }
+      }
+    }
+  }
+}
