@@ -33,10 +33,11 @@ Each citation produces one structured dataset row:
 
 ```json
 {
-  "input": "10.1016/S0140-6736(97)11096-0",
-  "verdict": "RETRACTED",
+  "source": "identifiers",
+  "query": "10.1016/S0140-6736(97)11096-0",
   "verified": false,
-  "registry": "crossref",
+  "verdict": "RETRACTED",
+  "registry": "Crossref",
   "title": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
   "authors": ["AJ Wakefield", "SH Murch", "A Anthony"],
   "year": 1998,
@@ -46,8 +47,9 @@ Each citation produces one structured dataset row:
   "arxiv_id": null,
   "url": "https://doi.org/10.1016/s0140-6736(97)11096-0",
   "issues": [
-    "RETRACTED: Registry metadata indicates this article has been retracted."
+    "RETRACTED PAPER ALERT: This work has been flagged as RETRACTED."
   ],
+  "checks": {},
   "bibtex": "@article{wakefield1998ileallymphoidnodular,\n  author = {AJ Wakefield and SH Murch and A Anthony},\n  title = {Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children},\n  journal = {The Lancet},\n  year = {1998},\n  doi = {10.1016/s0140-6736(97)11096-0}\n}",
   "ris": "TY  - JOUR\nTI  - Ileal-lymphoid-nodular hyperplasia...\nDO  - 10.1016/s0140-6736(97)11096-0\nER  -"
 }
@@ -74,6 +76,9 @@ Each citation produces one structured dataset row:
 ---
 
 ## ❓ FAQ
+
+**Do I get charged if a document URL fails to download?**  
+No. Unreachable or oversized (>20 MB) document URLs are logged to the Key-Value Store (`ERRORS`) and are not pushed as billable dataset items.
 
 **Do I need Crossref, NCBI, or OpenAlex API keys?**  
 No. CiteGuard queries public scholarly APIs out of the box with polite rate handling and automatic retries.
