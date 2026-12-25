@@ -5,6 +5,8 @@
   "description": "Detect hallucinated DOIs, Chimera metadata mismatches, and retracted papers across Crossref, DataCite, PubMed, OpenAlex & arXiv. Accepts bulk IDs, raw text, BibTeX/RIS, or PDF/document URLs.",
   "version": "0.1",
   "buildTag": "latest",
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 512,
   "dockerfile": "../Dockerfile",
   "input": "./input_schema.json",
   "output": "./output_schema.json",
