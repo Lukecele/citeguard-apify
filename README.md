@@ -91,9 +91,13 @@ Yes — use **[CiteGuard Web](https://lucacelebrano.me/citeguard/)** for drag-an
 
 ---
 
-## 🔗 Links & Attribution
+## 🔗 Related Actors & Attribution
 
 - **Live Examples on Apify:** [Verify DOIs & Retractions](https://apify.com/accessguard-eaa/citeguard-apify/examples/verify-dois-fake-citations-retractions) · [Audit BibTeX / Markdown](https://apify.com/accessguard-eaa/citeguard-apify/examples/audit-bibtex-markdown-references)
 - **Web App:** [lucacelebrano.me/citeguard](https://lucacelebrano.me/citeguard/)
 - **Open-Source Core (`citeguard-mcp`):** [github.com/Lukecele/citeguard-mcp](https://github.com/Lukecele/citeguard-mcp)
-- **Author:** Luca Celebrano (`luca.celebrano1@gmail.com`) · MIT License
+- **Related Apify Actors by the Same Author:**
+  - **[Paper Pulse — PubMed, bioRxiv & medRxiv Literature Scraper](https://apify.com/accessguard-eaa/paper-pulse-apify)** — Discover recent clinical papers & preprints with extracted N, HR, OR, p-values, and BibTeX, then verify them with CiteGuard.
+  - **[GEO & AEO Audit — AI Search Readiness & `llms.txt` Checker](https://apify.com/accessguard-eaa/geo-aeo-llms-audit)** — Audit websites for 12 AI crawlers, `/llms.txt`, JSON-LD Schema.org, and SSR citability.
+  - **[AccessGuard — EAA & WCAG 2.1 Website & PDF Accessibility](https://apify.com/accessguard-eaa/accessguard-eaa)** — Audit websites and PDFs against EU EAA & WCAG 2.1 AA in EN/IT.
+- **Author:** [Luca Celebrano](https://lucacelebrano.me/) (`luca.celebrano1@gmail.com`) · MIT License
