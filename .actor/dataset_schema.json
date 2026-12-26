@@ -18,6 +18,9 @@
       "doi": { "type": ["string", "null"], "description": "Canonical DOI if available." },
       "url": { "type": ["string", "null"], "description": "Canonical registry URL." },
       "issues": { "type": "array", "items": { "type": "string" }, "description": "Specific mismatches, 404s, or retraction warnings." },
+      "warnings": { "type": "array", "items": { "type": "string" }, "description": "Non-blocking editorial notices such as Crossref publisher Corrections, Errata, or Expressions of Concern." },
+      "has_correction": { "type": "boolean", "description": "True when Crossref/DataCite reports a published correction, erratum, or newer superseding version." },
+      "correction_notices": { "type": "array", "items": { "type": "object" }, "description": "Structured correction/erratum metadata (label, DOI, date, direction)." },
       "bibtex": { "type": ["string", "null"], "description": "Normalized verified BibTeX entry." },
       "ris": { "type": ["string", "null"], "description": "Normalized verified RIS entry for Zotero/EndNote." }
     }

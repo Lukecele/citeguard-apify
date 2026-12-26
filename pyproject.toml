@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68.0", "wheel"]
+requires = ["setuptools>=77.0.3", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,8 @@ name = "citeguard-apify"
 version = "0.1.0"
 description = "Apify Store Actor for CiteGuard — verify DOIs, PMIDs, arXiv IDs, PDFs, LaTeX, BibTeX & RIS references for hallucinations, Chimera mismatches & retractions."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [
   { name = "Luca Celebrano", email = "luca.celebrano1@gmail.com" }
