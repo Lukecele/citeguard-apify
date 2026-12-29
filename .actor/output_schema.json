@@ -1,13 +1,20 @@
 {
   "actorOutputSchemaVersion": 1,
   "title": "CiteGuard Citation Verification Output",
-  "description": "One structured verification record per audited citation (verdict, registry, metadata, issues, BibTeX & RIS).",
+  "description": "One structured verification record per audited citation (verdict, registry, metadata, issues, correction notices, BibTeX & RIS).",
+  "type": "object",
   "properties": {
     "citations": {
       "type": "string",
       "title": "Verified Citations Dataset",
       "description": "Dataset with one verification item per DOI, PMID, arXiv ID, or extracted reference.",
       "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "errors": {
+      "type": "string",
+      "title": "Skipped URL Errors",
+      "description": "Unreachable or invalid document URLs skipped without charging Pay-per-Event fees (present only if any URL failed).",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/ERRORS"
     }
   }
 }

@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "citeguard-citation-verifier",
   "title": "CiteGuard — Scientific Citation, DOI & Retraction Verifier",
-  "description": "Detect hallucinated DOIs, Chimera metadata mismatches, and retracted papers across Crossref, DataCite, PubMed, OpenAlex & arXiv. Accepts bulk IDs, raw text, BibTeX/RIS, or PDF/document URLs.",
+  "description": "Detect hallucinated DOIs, Chimera author/title/year mismatches, Crossref updated-by correction/erratum & retraction notices across Crossref, DataCite, PubMed, OpenAlex & arXiv. Accepts bulk IDs, raw text, BibTeX/RIS/LaTeX or PDF URLs and outputs BibTeX & RIS.",
   "version": "0.1",
   "buildTag": "latest",
   "minMemoryMbytes": 128,
@@ -11,7 +11,8 @@
   "input": "./input_schema.json",
   "output": "./output_schema.json",
   "storages": {
-    "dataset": "./dataset_schema.json"
+    "dataset": "./dataset_schema.json",
+    "keyValueStore": "./key_value_store_schema.json"
   },
   "categories": ["AI", "AUTOMATION", "DEVELOPER_TOOLS"]
 }
