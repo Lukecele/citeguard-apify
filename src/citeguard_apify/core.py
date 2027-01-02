@@ -13,6 +13,8 @@ import httpx
 import pymupdf
 from citeguard_mcp.verifier import audit_text, verify_citation
 
+from .analytics import normalize_and_deduplicate_identifiers, summarize_batch_integrity
+
 MAX_DOC_BYTES = 20 * 1024 * 1024  # 20 MB
 
 
@@ -131,7 +133,9 @@ def run_verification_with_errors(actor_input: dict[str, Any]) -> tuple[list[dict
     Returns ``(rows, fetch_errors)`` so unreachable URLs are reported without being charged as dataset items.
     """
     max_citations = max(1, min(int(actor_input.get("maxCitations") or 100), 500))
-    identifiers: list[str] = [str(x).strip() for x in (actor_input.get("identifiers") or []) if str(x).strip()]
+    identifiers: list[str] = normalize_and_deduplicate_identifiers(
+        [str(x) for x in (actor_input.get("identifiers") or [])]
+    )
     text: str = str(actor_input.get("text") or "").strip()
     urls: list[str] = [str(u).strip() for u in (actor_input.get("urls") or []) if str(u).strip()][:10]
 
